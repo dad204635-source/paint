@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "paintmod",
+  "version": "1.0.0",
+  "name": "Paint Menu",
+  "description": "Рисовалка прямо в Minecraft",
+  "environment": "client",
+  "entrypoints": { "client": ["paintmod.PaintMod"] },
+  "depends": { "minecraft": "1.21.10", "fabricloader": ">=0.17.0", "fabric-api": "*", "java": ">=21" }
+}
